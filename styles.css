@@ -9,3 +9,56 @@
 @media(max-width:700px){html{scroll-padding-top:68px}.site-header{height:68px;padding:0 5%}.brand img{width:39px;height:39px}.brand-name{font-size:12px}.nav{display:none;position:absolute;top:68px;left:0;right:0;background:#071522;padding:18px 5% 26px;align-items:stretch;gap:0;border-top:1px solid rgba(216,182,110,.2);box-shadow:0 20px 30px rgba(0,0,0,.25)}.nav.open{display:flex;flex-direction:column}.nav-link{padding:13px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:13px}.nav-cta{align-self:flex-start;margin-top:17px}.menu-toggle{display:flex;background:none;border:0;width:38px;height:38px;flex-direction:column;justify-content:center;gap:6px;padding:7px}.menu-toggle span{display:block;height:1px;width:24px;background:var(--gold);transition:transform .2s}.menu-toggle[aria-expanded=true] span:first-child{transform:translateY(3.5px) rotate(45deg)}.menu-toggle[aria-expanded=true] span:last-child{transform:translateY(-3.5px) rotate(-45deg)}.hero{height:auto;min-height:0;max-height:none;display:flex;flex-direction:column;align-items:stretch;padding:74px 7% 55px;gap:27px}.hero-content{padding:0}.eyebrow{font-size:8px}h1{font-size:clamp(53px,12vw,76px);margin:23px 0 16px}.hero-copy{font-size:13px;max-width:400px}.hero-actions{gap:17px;flex-wrap:wrap}.button{padding:14px 17px;font-size:11px}.text-link{font-size:10px}.hero-proof{margin-top:34px}.hero-visual{width:100%;height:370px;min-height:0;max-height:430px;margin:4px auto 14px}.hero-photo{inset:6% 9% 5% 10%}.visual-shade{inset:6% 9% 5% 10%}.orbit-a{inset:1% 5% 0 4%}.orbit-b{inset:0 1% 0 0}.card-top{left:-1%;top:13%}.card-bottom{right:-1%;bottom:13%}.floating-card{padding:10px 12px}.floating-card b{font-size:9px}.floating-card small{font-size:8px}.visual-label{left:17%;bottom:9%;font-size:7px}.visual-index{right:5%;bottom:-1%}.scroll-cue{display:none}.ticker{height:47px}.ticker-track{gap:25px;justify-content:flex-start;width:max-content}.ticker span{font-size:8px}.section{padding:73px 7%}.section-kicker{font-size:7px;gap:10px}.kicker-line{width:25px}.about-grid{grid-template-columns:1fr;gap:12px;padding:48px 0 35px}.section h2{font-size:48px}.about-copy{padding-top:0}.about-copy p{font-size:12px}.about-stats{gap:0;justify-content:space-between}.about-stats strong{font-size:21px}.about-stats span{font-size:8px}.about-image{height:260px}.image-caption{left:20px;bottom:20px}.image-caption b{font-size:26px}.image-stamp{width:55px;height:55px;font-size:8px;right:16px;top:15px}.courses{padding-top:72px;padding-bottom:72px}.courses-intro{display:block;margin:48px 0 28px}.courses-intro h2{font-size:46px}.intro-copy{margin-top:18px;font-size:11px}.course-grid{gap:12px}.course-image{height:140px}.course-info{padding:15px 13px 17px}.course-tag{font-size:6px}.course-info h3{font-size:15px}.course-info p{font-size:9px;min-height:70px}.course-link{font-size:9px}.courses-note{line-height:1.8;font-size:9px}.courses-note a{display:block;margin:5px 0 0}.testimonials{padding-top:72px;padding-bottom:80px}.testimonial-head{margin:43px 0 26px}.testimonial-head h2{font-size:43px}.testimonial-stage{padding:34px 25px 82px;min-height:330px}.testimonial blockquote{font-size:17px;line-height:1.65}.testimonial-controls{right:20px;bottom:22px;gap:20px}.testimonial-side-note{display:none}.testimonial-decoration{font-size:230px;top:5%;right:2%}.enquiry{padding-top:72px;padding-bottom:75px}.enquiry-grid{grid-template-columns:1fr;gap:36px;padding-top:45px}.enquiry-copy h2{font-size:49px}.contact-details{margin-top:26px}.enquiry-form{padding:27px 20px 22px}.form-row{grid-template-columns:1fr;gap:0}.footer{padding:24px 7%;flex-wrap:wrap}.footer-tagline{display:none}.footer .copyright{order:3;width:100%}.back-top{margin-left:auto}}
 @media(max-width:390px){.hero-actions{align-items:flex-start;flex-direction:column}.hero-visual{height:320px}.course-grid{grid-template-columns:1fr}.course-image{height:190px}.course-info p{min-height:0}.testimonial-stage{padding-left:21px;padding-right:21px}.section-kicker{letter-spacing:.11em}.kicker-line{width:16px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+/* Orange and white academy theme */
+:root{--navy:#fff;--navy2:#fff;--gold:#f47721;--gold-light:#ff974c;--wine:#d95f1a;--cream:#fff;--ink:#292521;--muted:#756e67;--line:rgba(58,48,39,.13)}
+body{background:#fff;color:#292521}
+.site-header{background:rgba(255,255,255,.98);border-bottom-color:rgba(244,119,33,.2)}
+.brand{color:#292521}
+.brand img{border-color:rgba(244,119,33,.55)}
+.nav-link{color:#756e67}
+.nav-link:hover,.nav-link.active{color:#d95f1a}
+.button{color:#fff}
+.hero{background:#fff;color:#292521}
+.hero:before{background:radial-gradient(ellipse at 23% 37%,rgba(255,190,137,.22),transparent 50%),linear-gradient(105deg,#fff 18%,#fffaf5 63%,#fff 100%)}
+.hero-copy,.hero-proof small{color:#77716a}
+.hero-proof strong{color:#292521}
+.text-link{color:#514b45}
+.proof-avatars span:last-child{background:#fff1e7;color:#d95f1a}
+.proof-separator{background:rgba(41,37,33,.16)}
+.visual-label{color:#fff}
+.visual-index{color:#756e67}
+.scroll-cue{color:#756e67}
+.glow-one{background:radial-gradient(circle,rgba(244,119,33,.13),transparent 70%)}
+.glow-two{background:radial-gradient(circle,rgba(217,95,26,.08),transparent 70%)}
+.ticker{background:#f47721;color:#fff}
+.ticker i{color:#fff}
+.section h2{color:#292521}
+.section h2 em{color:#d95f1a}
+.overline,.section-kicker,.course-tag,.form-heading{color:#d16b26}
+.kicker-line{background:#f3a16a}
+.about{background:#fff}
+.about-stats strong{color:#d95f1a}
+.courses{background:#fff4eb}
+.course-card{background:#fff}
+.testimonials{background:#fff;color:#292521}
+.testimonials .section-kicker{color:#d16b26}
+.testimonials .kicker-line{background:#f3a16a}
+.testimonial-head h2{color:#292521}
+.testimonial-head h2 em{color:#d95f1a}
+.testimonial-head .overline{color:#d16b26}
+.testimonial-decoration{color:rgba(244,119,33,.07)}
+.testimonial-stage{background:#fff;color:#292521;border:1px solid rgba(244,119,33,.17);box-shadow:0 20px 70px rgba(90,51,20,.08)}
+.quote-mark,.testimonial-side-note,.testimonial-side-note span{color:#d95f1a}
+.testimonial blockquote{color:#403a34}
+.testimonial-side-note p{color:#d95f1a}
+.dot.active{background:#f47721}
+.carousel-button:hover{background:#fff0e4}
+.enquiry{background:#fffaf6}
+.contact-icon{border-color:rgba(244,119,33,.4);color:#d95f1a}
+.contact-details small{color:#d16b26}
+.footer{background:#fff;color:#292521;border-top:1px solid rgba(244,119,33,.2)}
+.footer .brand{color:#292521}
+.footer .copyright,.back-top{color:#756e67}
+.back-top,.footer-tagline{color:#d95f1a}
+@media(max-width:700px){.nav{background:#fff;border-top-color:rgba(244,119,33,.2)}.nav-link{border-bottom-color:rgba(41,37,33,.08)}.menu-toggle span{background:#f47721}}
